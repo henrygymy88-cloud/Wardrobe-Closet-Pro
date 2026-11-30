@@ -1,0 +1,1212 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "40349a01730c3129e0c6ddb454ab5876"
+    },
+    {
+        "path": "about-us",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/about-us/index.html",
+        "type": "file",
+        "md5": "f91d5b170bf79c2fafa7eab9a522adc6"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "e5909a88ba1158a79ba2dbf82d6b2d86"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "99a9c549237f04b501682ead35569509"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "0dbe2aa6ff68ee10c9eaf9a26e93ae05"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/dynamic/fonts",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/dynamic/fonts/aleo",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/dynamic/fonts/aleo/aleo.woff2",
+        "type": "file",
+        "md5": "d972168af4846da95cd20803fd9e9b8b"
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "bbe9995f7e2156956f75b2b1201a8dc8"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "b2d91bcadbf5db401b76eb5bb3092eb7"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "7c0d2bb7276904b382e80bf2d85e8a96"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "edadc70a4de28c12ca24735b42f0f99d"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "92c2948f54b3fbcc72bd7c6755b6efea"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/andy-c-goad",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/andy-c-goad/index.html",
+        "type": "file",
+        "md5": "b0f4ae67f0f9b72b761449c075d310cf"
+    },
+    {
+        "path": "authors/andy-c-goad/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/andy-c-goad/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/andy-c-goad/page/2/index.html",
+        "type": "file",
+        "md5": "4fd4286f49185031829dbf5ad54dd633"
+    },
+    {
+        "path": "contact-us",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/contact-us/index.html",
+        "type": "file",
+        "md5": "31d23266bd53753f5d6ed5aa4b9dfd49"
+    },
+    {
+        "path": "creating-a-stylish-and-functional-bedroom-with-modern-storage-solutions",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-a-stylish-and-functional-bedroom-with-modern-storage-solutions/index.html",
+        "type": "file",
+        "md5": "6fb5c756f61b61b5365034da987fff44"
+    },
+    {
+        "path": "creating-a-stylish-and-functional-bedroom-with-modern-wardrobe-designs",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-a-stylish-and-functional-bedroom-with-modern-wardrobe-designs/index.html",
+        "type": "file",
+        "md5": "4e6a7d153c0a430f13f37a3e8ec82e77"
+    },
+    {
+        "path": "creating-a-stylish-and-organized-bedroom-with-modern-storage-solutions",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-a-stylish-and-organized-bedroom-with-modern-storage-solutions/index.html",
+        "type": "file",
+        "md5": "f6b0c69481a0c2d4dfd3e8b5400f58df"
+    },
+    {
+        "path": "creating-an-organized-and-luxurious-bedroom-with-functional-storage-furniture",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-an-organized-and-luxurious-bedroom-with-functional-storage-furniture/index.html",
+        "type": "file",
+        "md5": "8c7fcd15372fb74033372bea29e409da"
+    },
+    {
+        "path": "creating-an-organized-and-stylish-closet-for-modern-living",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-an-organized-and-stylish-closet-for-modern-living/index.html",
+        "type": "file",
+        "md5": "da95387898572bb2271515831a514329"
+    },
+    {
+        "path": "creating-an-organized-and-stylish-home-with-modern-storage-solutions",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-an-organized-and-stylish-home-with-modern-storage-solutions/index.html",
+        "type": "file",
+        "md5": "9676f0c0ff1e0152c5f0496e36a70d0d"
+    },
+    {
+        "path": "creating-an-organized-and-stylish-home-with-smart-shoe-storage-solutions",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-an-organized-and-stylish-home-with-smart-shoe-storage-solutions/index.html",
+        "type": "file",
+        "md5": "319d6a58ecabda518cf7aafbc18245c5"
+    },
+    {
+        "path": "creative-bedroom-storage-solutions-for-modern-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creative-bedroom-storage-solutions-for-modern-homes/index.html",
+        "type": "file",
+        "md5": "281532991be573a520b75157e5ad1b01"
+    },
+    {
+        "path": "elegant-bedroom-storage-ideas-for-protecting-and-organizing-personal-accessories",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elegant-bedroom-storage-ideas-for-protecting-and-organizing-personal-accessories/index.html",
+        "type": "file",
+        "md5": "8b132e76fb65ee191f814d01fd03333e"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "34811ced97d8d2c98813edeb0e6a5220"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "8c7b9400c1405d98cacf89b6a8fe5a50"
+    },
+    {
+        "path": "how-to-create-a-brighter-and-more-spacious-bedroom-with-smart-design-choices",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-create-a-brighter-and-more-spacious-bedroom-with-smart-design-choices/index.html",
+        "type": "file",
+        "md5": "57d487939afc696c600ebbd37aafafbd"
+    },
+    {
+        "path": "how-to-create-a-stylish-and-functional-bedroom-with-unique-storage-furniture",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-create-a-stylish-and-functional-bedroom-with-unique-storage-furniture/index.html",
+        "type": "file",
+        "md5": "1449d8f9e63901ddb77fef0faf1387ac"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "cdbc51b5516c8d7247cc6d323f2ef7d7"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/posts",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/posts/10",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/10/images-2026-11-24T190648.676.jpg",
+        "type": "file",
+        "md5": "c5e51c40c81d07cfa66142a916e9386a"
+    },
+    {
+        "path": "media/posts/10/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/10/responsive/images-2026-11-24T190648.676-md.jpg",
+        "type": "file",
+        "md5": "be41cf2b5b6edac6670ec2264cec006a"
+    },
+    {
+        "path": "/media/posts/10/responsive/images-2026-11-24T190648.676-sm.jpg",
+        "type": "file",
+        "md5": "be41cf2b5b6edac6670ec2264cec006a"
+    },
+    {
+        "path": "/media/posts/10/responsive/images-2026-11-24T190648.676-xl.jpg",
+        "type": "file",
+        "md5": "be41cf2b5b6edac6670ec2264cec006a"
+    },
+    {
+        "path": "/media/posts/10/responsive/images-2026-11-24T190648.676-xs.jpg",
+        "type": "file",
+        "md5": "83337dec97e4d726d6640985092d042f"
+    },
+    {
+        "path": "media/posts/11",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/11/images-2026-11-24T194458.044-2.jpg",
+        "type": "file",
+        "md5": "70f4088f0417854c79590e8001337d3a"
+    },
+    {
+        "path": "/media/posts/11/images-2026-11-24T194458.044.jpg",
+        "type": "file",
+        "md5": "70f4088f0417854c79590e8001337d3a"
+    },
+    {
+        "path": "media/posts/11/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/11/responsive/images-2026-11-24T194458.044-2-md.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/11/responsive/images-2026-11-24T194458.044-2-sm.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/11/responsive/images-2026-11-24T194458.044-2-xl.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/11/responsive/images-2026-11-24T194458.044-2-xs.jpg",
+        "type": "file",
+        "md5": "c4f4ef4bd4183ac770eb9d54eb11214c"
+    },
+    {
+        "path": "/media/posts/11/responsive/images-2026-11-24T194458.044-md.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/11/responsive/images-2026-11-24T194458.044-sm.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/11/responsive/images-2026-11-24T194458.044-xl.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/11/responsive/images-2026-11-24T194458.044-xs.jpg",
+        "type": "file",
+        "md5": "c4f4ef4bd4183ac770eb9d54eb11214c"
+    },
+    {
+        "path": "media/posts/12",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/12/images-2026-11-24T194458.044.jpg",
+        "type": "file",
+        "md5": "70f4088f0417854c79590e8001337d3a"
+    },
+    {
+        "path": "media/posts/12/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/12/responsive/images-2026-11-24T194458.044-md.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/12/responsive/images-2026-11-24T194458.044-sm.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/12/responsive/images-2026-11-24T194458.044-xl.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/12/responsive/images-2026-11-24T194458.044-xs.jpg",
+        "type": "file",
+        "md5": "c4f4ef4bd4183ac770eb9d54eb11214c"
+    },
+    {
+        "path": "media/posts/13",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/13/images-2026-11-24T194458.044.jpg",
+        "type": "file",
+        "md5": "70f4088f0417854c79590e8001337d3a"
+    },
+    {
+        "path": "media/posts/13/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/13/responsive/images-2026-11-24T194458.044-md.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/13/responsive/images-2026-11-24T194458.044-sm.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/13/responsive/images-2026-11-24T194458.044-xl.jpg",
+        "type": "file",
+        "md5": "95cc798c1901afbee32b2a408538d601"
+    },
+    {
+        "path": "/media/posts/13/responsive/images-2026-11-24T194458.044-xs.jpg",
+        "type": "file",
+        "md5": "c4f4ef4bd4183ac770eb9d54eb11214c"
+    },
+    {
+        "path": "media/posts/14",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/14/images-2026-11-24T195525.752-2.jpg",
+        "type": "file",
+        "md5": "c825252600c29d8613dd35e3bfd1b459"
+    },
+    {
+        "path": "/media/posts/14/images-2026-11-24T195525.752.jpg",
+        "type": "file",
+        "md5": "c825252600c29d8613dd35e3bfd1b459"
+    },
+    {
+        "path": "media/posts/14/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/14/responsive/images-2026-11-24T195525.752-2-md.jpg",
+        "type": "file",
+        "md5": "7119994abc4cdacd13db5097ec309346"
+    },
+    {
+        "path": "/media/posts/14/responsive/images-2026-11-24T195525.752-2-sm.jpg",
+        "type": "file",
+        "md5": "119dfeb326641bb9125190c1dd755178"
+    },
+    {
+        "path": "/media/posts/14/responsive/images-2026-11-24T195525.752-2-xl.jpg",
+        "type": "file",
+        "md5": "7119994abc4cdacd13db5097ec309346"
+    },
+    {
+        "path": "/media/posts/14/responsive/images-2026-11-24T195525.752-2-xs.jpg",
+        "type": "file",
+        "md5": "25ed8448f5055c4584a25a04c9851ac4"
+    },
+    {
+        "path": "/media/posts/14/responsive/images-2026-11-24T195525.752-md.jpg",
+        "type": "file",
+        "md5": "7119994abc4cdacd13db5097ec309346"
+    },
+    {
+        "path": "/media/posts/14/responsive/images-2026-11-24T195525.752-sm.jpg",
+        "type": "file",
+        "md5": "119dfeb326641bb9125190c1dd755178"
+    },
+    {
+        "path": "/media/posts/14/responsive/images-2026-11-24T195525.752-xl.jpg",
+        "type": "file",
+        "md5": "7119994abc4cdacd13db5097ec309346"
+    },
+    {
+        "path": "/media/posts/14/responsive/images-2026-11-24T195525.752-xs.jpg",
+        "type": "file",
+        "md5": "25ed8448f5055c4584a25a04c9851ac4"
+    },
+    {
+        "path": "media/posts/15",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/15/images-2026-11-30T200551.355.jpg",
+        "type": "file",
+        "md5": "fab8764b2b1f30ed89604dbe9a0e3634"
+    },
+    {
+        "path": "/media/posts/15/images-2026-11-30T200602.967.jpg",
+        "type": "file",
+        "md5": "877ea145256f8b67d9a73285c0d7190c"
+    },
+    {
+        "path": "media/posts/15/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/15/responsive/images-2026-11-30T200551.355-md.jpg",
+        "type": "file",
+        "md5": "ac11ee7223ecde481e98927d0adae5f0"
+    },
+    {
+        "path": "/media/posts/15/responsive/images-2026-11-30T200551.355-sm.jpg",
+        "type": "file",
+        "md5": "ac11ee7223ecde481e98927d0adae5f0"
+    },
+    {
+        "path": "/media/posts/15/responsive/images-2026-11-30T200551.355-xl.jpg",
+        "type": "file",
+        "md5": "ac11ee7223ecde481e98927d0adae5f0"
+    },
+    {
+        "path": "/media/posts/15/responsive/images-2026-11-30T200551.355-xs.jpg",
+        "type": "file",
+        "md5": "cc4ad8262d55cd03c41fc9571cdd6ca2"
+    },
+    {
+        "path": "/media/posts/15/responsive/images-2026-11-30T200602.967-md.jpg",
+        "type": "file",
+        "md5": "6a5a8cdde5fb95fd04593fd765ab24bc"
+    },
+    {
+        "path": "/media/posts/15/responsive/images-2026-11-30T200602.967-sm.jpg",
+        "type": "file",
+        "md5": "6a5a8cdde5fb95fd04593fd765ab24bc"
+    },
+    {
+        "path": "/media/posts/15/responsive/images-2026-11-30T200602.967-xl.jpg",
+        "type": "file",
+        "md5": "6a5a8cdde5fb95fd04593fd765ab24bc"
+    },
+    {
+        "path": "/media/posts/15/responsive/images-2026-11-30T200602.967-xs.jpg",
+        "type": "file",
+        "md5": "bab0416bc692e8ce79f7b9f4e9cae818"
+    },
+    {
+        "path": "media/posts/16",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/16/images-2026-11-30T201042.951.jpg",
+        "type": "file",
+        "md5": "6fed9e52ad0384c80630b5316c3c0390"
+    },
+    {
+        "path": "/media/posts/16/images-2026-11-30T201056.063.jpg",
+        "type": "file",
+        "md5": "1062b64334d0945dfba0a8dcbf206399"
+    },
+    {
+        "path": "media/posts/16/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/16/responsive/images-2026-11-30T201042.951-md.jpg",
+        "type": "file",
+        "md5": "d606fd64fc390c6660a98157da6cf15e"
+    },
+    {
+        "path": "/media/posts/16/responsive/images-2026-11-30T201042.951-sm.jpg",
+        "type": "file",
+        "md5": "d606fd64fc390c6660a98157da6cf15e"
+    },
+    {
+        "path": "/media/posts/16/responsive/images-2026-11-30T201042.951-xl.jpg",
+        "type": "file",
+        "md5": "d606fd64fc390c6660a98157da6cf15e"
+    },
+    {
+        "path": "/media/posts/16/responsive/images-2026-11-30T201042.951-xs.jpg",
+        "type": "file",
+        "md5": "e4091e82758e12a79c90187c2f631a45"
+    },
+    {
+        "path": "/media/posts/16/responsive/images-2026-11-30T201056.063-md.jpg",
+        "type": "file",
+        "md5": "4695b0a5429cc75f03d677e753e84259"
+    },
+    {
+        "path": "/media/posts/16/responsive/images-2026-11-30T201056.063-sm.jpg",
+        "type": "file",
+        "md5": "907c982bc82cd55895f2e582bba4aa43"
+    },
+    {
+        "path": "/media/posts/16/responsive/images-2026-11-30T201056.063-xl.jpg",
+        "type": "file",
+        "md5": "4695b0a5429cc75f03d677e753e84259"
+    },
+    {
+        "path": "/media/posts/16/responsive/images-2026-11-30T201056.063-xs.jpg",
+        "type": "file",
+        "md5": "14eeab920b737fe2c0a5540901a5ce78"
+    },
+    {
+        "path": "media/posts/17",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/17/images-2026-11-30T201555.351.jpg",
+        "type": "file",
+        "md5": "ba60d7f2110c46bc2fc69d015d6e9a7a"
+    },
+    {
+        "path": "/media/posts/17/images-2026-11-30T201606.376.jpg",
+        "type": "file",
+        "md5": "01f752bf0ceb406753b11fa54a8f112b"
+    },
+    {
+        "path": "media/posts/17/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/17/responsive/images-2026-11-30T201555.351-md.jpg",
+        "type": "file",
+        "md5": "1ada0c908a3bc562e6c8e7cbf8744959"
+    },
+    {
+        "path": "/media/posts/17/responsive/images-2026-11-30T201555.351-sm.jpg",
+        "type": "file",
+        "md5": "edcf0571dae4ee77de69c9085f1c524f"
+    },
+    {
+        "path": "/media/posts/17/responsive/images-2026-11-30T201555.351-xl.jpg",
+        "type": "file",
+        "md5": "1ada0c908a3bc562e6c8e7cbf8744959"
+    },
+    {
+        "path": "/media/posts/17/responsive/images-2026-11-30T201555.351-xs.jpg",
+        "type": "file",
+        "md5": "18cfbe0a81bcdc65fed3fd45824255a9"
+    },
+    {
+        "path": "/media/posts/17/responsive/images-2026-11-30T201606.376-md.jpg",
+        "type": "file",
+        "md5": "32c7eff13b57f5ea6ab87ec561aee883"
+    },
+    {
+        "path": "/media/posts/17/responsive/images-2026-11-30T201606.376-sm.jpg",
+        "type": "file",
+        "md5": "32c7eff13b57f5ea6ab87ec561aee883"
+    },
+    {
+        "path": "/media/posts/17/responsive/images-2026-11-30T201606.376-xl.jpg",
+        "type": "file",
+        "md5": "32c7eff13b57f5ea6ab87ec561aee883"
+    },
+    {
+        "path": "/media/posts/17/responsive/images-2026-11-30T201606.376-xs.jpg",
+        "type": "file",
+        "md5": "eca36c28fdfbb6be3dba6fc424eec624"
+    },
+    {
+        "path": "media/posts/18",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/images-2026-11-30T202031.107.jpg",
+        "type": "file",
+        "md5": "2ed9c1310127834884ea2f926d7368ab"
+    },
+    {
+        "path": "/media/posts/18/images-2026-11-30T202041.108.jpg",
+        "type": "file",
+        "md5": "f82e6c20b08d43e66db4b6b13119b61c"
+    },
+    {
+        "path": "media/posts/18/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T202031.107-md.jpg",
+        "type": "file",
+        "md5": "93b134d73b00690b248f613f8ca52ccc"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T202031.107-sm.jpg",
+        "type": "file",
+        "md5": "04c267b01664fef78fd17567a62edb7c"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T202031.107-xl.jpg",
+        "type": "file",
+        "md5": "93b134d73b00690b248f613f8ca52ccc"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T202031.107-xs.jpg",
+        "type": "file",
+        "md5": "4b0adb6e7a4272c102f2a32436356301"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T202041.108-md.jpg",
+        "type": "file",
+        "md5": "54c45a4e16e9192f13a2e8ea0837a4a1"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T202041.108-sm.jpg",
+        "type": "file",
+        "md5": "2a8e9f589362d509be2de5c18dedcad7"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T202041.108-xl.jpg",
+        "type": "file",
+        "md5": "54c45a4e16e9192f13a2e8ea0837a4a1"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T202041.108-xs.jpg",
+        "type": "file",
+        "md5": "f3b6cf3603a03c3ffac1277e9b57eb7e"
+    },
+    {
+        "path": "media/posts/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/4/images-2026-11-24T183520.535.jpg",
+        "type": "file",
+        "md5": "c32527e0cc688b56f80dbe489b152523"
+    },
+    {
+        "path": "media/posts/4/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/4/responsive/images-2026-11-24T183520.535-md.jpg",
+        "type": "file",
+        "md5": "ab779eef7c145efe235d96d27910d437"
+    },
+    {
+        "path": "/media/posts/4/responsive/images-2026-11-24T183520.535-sm.jpg",
+        "type": "file",
+        "md5": "1b6e1b5d03de519c90f79a111a055386"
+    },
+    {
+        "path": "/media/posts/4/responsive/images-2026-11-24T183520.535-xl.jpg",
+        "type": "file",
+        "md5": "ab779eef7c145efe235d96d27910d437"
+    },
+    {
+        "path": "/media/posts/4/responsive/images-2026-11-24T183520.535-xs.jpg",
+        "type": "file",
+        "md5": "d5dddd783501ad60e5d8e6fe744825e8"
+    },
+    {
+        "path": "media/posts/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/5/images-2026-11-24T183944.229.jpg",
+        "type": "file",
+        "md5": "9cf5b682899fc967c833c6630b16456c"
+    },
+    {
+        "path": "media/posts/5/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/5/responsive/images-2026-11-24T183944.229-md.jpg",
+        "type": "file",
+        "md5": "4a3f0fd04f731bda1e429ee1a7b16ebd"
+    },
+    {
+        "path": "/media/posts/5/responsive/images-2026-11-24T183944.229-sm.jpg",
+        "type": "file",
+        "md5": "28dbac822edb932a31c5acfee4e1c082"
+    },
+    {
+        "path": "/media/posts/5/responsive/images-2026-11-24T183944.229-xl.jpg",
+        "type": "file",
+        "md5": "4a3f0fd04f731bda1e429ee1a7b16ebd"
+    },
+    {
+        "path": "/media/posts/5/responsive/images-2026-11-24T183944.229-xs.jpg",
+        "type": "file",
+        "md5": "220492f7fe53e67bff732f7324d3d330"
+    },
+    {
+        "path": "media/posts/6",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/6/images-2026-11-24T184601.786.jpg",
+        "type": "file",
+        "md5": "98d2590a81640d5ebba9ad1971f7168f"
+    },
+    {
+        "path": "media/posts/6/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/6/responsive/images-2026-11-24T184601.786-md.jpg",
+        "type": "file",
+        "md5": "cec00f4055c2a359e6372ffcf489de90"
+    },
+    {
+        "path": "/media/posts/6/responsive/images-2026-11-24T184601.786-sm.jpg",
+        "type": "file",
+        "md5": "cec00f4055c2a359e6372ffcf489de90"
+    },
+    {
+        "path": "/media/posts/6/responsive/images-2026-11-24T184601.786-xl.jpg",
+        "type": "file",
+        "md5": "cec00f4055c2a359e6372ffcf489de90"
+    },
+    {
+        "path": "/media/posts/6/responsive/images-2026-11-24T184601.786-xs.jpg",
+        "type": "file",
+        "md5": "d3be87f92372ecbc2b506d0466de9124"
+    },
+    {
+        "path": "media/posts/7",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/7/images-2026-11-24T184917.855.jpg",
+        "type": "file",
+        "md5": "8683c8664a99eabcb5c588b707965bcc"
+    },
+    {
+        "path": "media/posts/7/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/7/responsive/images-2026-11-24T184917.855-md.jpg",
+        "type": "file",
+        "md5": "499d9fb83f2e498c82d187dace3c6af5"
+    },
+    {
+        "path": "/media/posts/7/responsive/images-2026-11-24T184917.855-sm.jpg",
+        "type": "file",
+        "md5": "499d9fb83f2e498c82d187dace3c6af5"
+    },
+    {
+        "path": "/media/posts/7/responsive/images-2026-11-24T184917.855-xl.jpg",
+        "type": "file",
+        "md5": "499d9fb83f2e498c82d187dace3c6af5"
+    },
+    {
+        "path": "/media/posts/7/responsive/images-2026-11-24T184917.855-xs.jpg",
+        "type": "file",
+        "md5": "49406f2198c3f796dc73ba85668a6282"
+    },
+    {
+        "path": "media/posts/8",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/8/images-2026-11-24T185400.412.jpg",
+        "type": "file",
+        "md5": "234233444b808edf1c90305a206e206c"
+    },
+    {
+        "path": "media/posts/8/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/8/responsive/images-2026-11-24T185400.412-md.jpg",
+        "type": "file",
+        "md5": "f132d527b4113a0d8d158dd385adba72"
+    },
+    {
+        "path": "/media/posts/8/responsive/images-2026-11-24T185400.412-sm.jpg",
+        "type": "file",
+        "md5": "80ae93b85b01057be54a930ad241a30f"
+    },
+    {
+        "path": "/media/posts/8/responsive/images-2026-11-24T185400.412-xl.jpg",
+        "type": "file",
+        "md5": "f132d527b4113a0d8d158dd385adba72"
+    },
+    {
+        "path": "/media/posts/8/responsive/images-2026-11-24T185400.412-xs.jpg",
+        "type": "file",
+        "md5": "c28f9e0e99c142668173087632b97243"
+    },
+    {
+        "path": "media/posts/9",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/9/images-2026-11-24T190153.811.jpg",
+        "type": "file",
+        "md5": "c30395a05619521462e44ee3772ce269"
+    },
+    {
+        "path": "media/posts/9/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/9/responsive/images-2026-11-24T190153.811-md.jpg",
+        "type": "file",
+        "md5": "70d3fbff2afc1caeabef527c834c3388"
+    },
+    {
+        "path": "/media/posts/9/responsive/images-2026-11-24T190153.811-sm.jpg",
+        "type": "file",
+        "md5": "61562b000221b65d19be0a5eec30e3c6"
+    },
+    {
+        "path": "/media/posts/9/responsive/images-2026-11-24T190153.811-xl.jpg",
+        "type": "file",
+        "md5": "70d3fbff2afc1caeabef527c834c3388"
+    },
+    {
+        "path": "/media/posts/9/responsive/images-2026-11-24T190153.811-xs.jpg",
+        "type": "file",
+        "md5": "b5562721e7ebaf2cee50566c771b59ed"
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/wardrobe-closet-pro-logo-md.png",
+        "type": "file",
+        "md5": "3e856d9c473fa61c876bd39d6b2f76a0"
+    },
+    {
+        "path": "/media/website/responsive/wardrobe-closet-pro-logo-sm.png",
+        "type": "file",
+        "md5": "2b2e25382f74986d0a0f4991ad3f1c4a"
+    },
+    {
+        "path": "/media/website/responsive/wardrobe-closet-pro-logo-xl.png",
+        "type": "file",
+        "md5": "f64a4fdc769b97223082455b4736f60a"
+    },
+    {
+        "path": "/media/website/responsive/wardrobe-closet-pro-logo-xs.png",
+        "type": "file",
+        "md5": "3dde417260af620dbf290d2b31f1b952"
+    },
+    {
+        "path": "/media/website/wardrobe-closet-pro-logo.png",
+        "type": "file",
+        "md5": "96646b603b4fed90fc59dd575761a718"
+    },
+    {
+        "path": "modern-bedroom-design-ideas-for-a-stylish-and-organized-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/modern-bedroom-design-ideas-for-a-stylish-and-organized-home/index.html",
+        "type": "file",
+        "md5": "f224d809fc48dcb612de9d1f4f3f34a7"
+    },
+    {
+        "path": "page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/2/index.html",
+        "type": "file",
+        "md5": "b29f7bd308d216c0b2f63c71751c1911"
+    },
+    {
+        "path": "privacy-policy",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/privacy-policy/index.html",
+        "type": "file",
+        "md5": "960852426411a0ce13b6e12f5b5c2003"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "af07d1f32ecaa2a21f00efaa522963dc"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "a7834f5faee8309c1cda57f748aa6403"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "smart-bedroom-organization-ideas-for-a-comfortable-and-clutter-free-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/smart-bedroom-organization-ideas-for-a-comfortable-and-clutter-free-home/index.html",
+        "type": "file",
+        "md5": "9bae1726d3cf4917a21f447d7c95272e"
+    },
+    {
+        "path": "smart-bedroom-storage-ideas-for-modern-and-organized-living-spaces",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/smart-bedroom-storage-ideas-for-modern-and-organized-living-spaces/index.html",
+        "type": "file",
+        "md5": "ec4c0ea2b0c8a8ff487a7ac62c47afe1"
+    },
+    {
+        "path": "smart-storage-solutions-for-bedrooms-with-unique-architectural-features",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/smart-storage-solutions-for-bedrooms-with-unique-architectural-features/index.html",
+        "type": "file",
+        "md5": "23ffaa1ff7728524b52c46d437834aa0"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "tags/built-in-wall-closets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/built-in-wall-closets/index.html",
+        "type": "file",
+        "md5": "6c2f3c7fdd081321ee52da11882576c0"
+    },
+    {
+        "path": "tags/closet-storage-drawers",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/closet-storage-drawers/index.html",
+        "type": "file",
+        "md5": "d34b4a0b24f2983d28dc7a0cf06c77d2"
+    },
+    {
+        "path": "tags/custom-island-dressers",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/custom-island-dressers/index.html",
+        "type": "file",
+        "md5": "b93ddbb3e3a8dfbf2549577ed80d036e"
+    },
+    {
+        "path": "tags/fitted-bedroom-closets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/fitted-bedroom-closets/index.html",
+        "type": "file",
+        "md5": "e493e51716b91d77d38bd68d34c2e315"
+    },
+    {
+        "path": "tags/glass-panel-wardrobes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/glass-panel-wardrobes/index.html",
+        "type": "file",
+        "md5": "228e6981ca315b1477fd35e74b3837e2"
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "e12327070eb4e07a6b94d762ac23453c"
+    },
+    {
+        "path": "tags/matte-finish-sliders",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/matte-finish-sliders/index.html",
+        "type": "file",
+        "md5": "59cda32a78418f7e16f03a5bde04b093"
+    },
+    {
+        "path": "tags/modular-closet-organizers",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/modular-closet-organizers/index.html",
+        "type": "file",
+        "md5": "3a6cfa46468313bd561b0bd4dc46e4ab"
+    },
+    {
+        "path": "tags/open-hanging-rails",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/open-hanging-rails/index.html",
+        "type": "file",
+        "md5": "a0e03310c0def78667f9ab54a4a83920"
+    },
+    {
+        "path": "tags/shoe-display-towers",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/shoe-display-towers/index.html",
+        "type": "file",
+        "md5": "44949f3822aab001171f52fa7b7fef2e"
+    },
+    {
+        "path": "tags/sliding-door-closets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/sliding-door-closets/index.html",
+        "type": "file",
+        "md5": "3a0dfd9c946f952f0557add779c9cec3"
+    },
+    {
+        "path": "tags/sloped-ceiling-closets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/sloped-ceiling-closets/index.html",
+        "type": "file",
+        "md5": "a33565de89976e1d55523f2b7c804d75"
+    },
+    {
+        "path": "tags/under-bed-drawer-units",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/under-bed-drawer-units/index.html",
+        "type": "file",
+        "md5": "e671515e6c5a6a5ed2870e2a7ed471ef"
+    },
+    {
+        "path": "tags/velvet-lined-jewelry-trays",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/velvet-lined-jewelry-trays/index.html",
+        "type": "file",
+        "md5": "ef388e2d3903bce4c1efd980693cff21"
+    },
+    {
+        "path": "tags/walk-in-wardrobe-systems",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/walk-in-wardrobe-systems/index.html",
+        "type": "file",
+        "md5": "7f7b99145768c79ac60b44a0014a2d20"
+    }
+]
