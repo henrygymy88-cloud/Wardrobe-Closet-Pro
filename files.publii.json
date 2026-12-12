@@ -2,7 +2,7 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "a0b5d4bfb456c04d6f027cf6c5c03056"
+        "md5": "df36f9972704fccdfa07ec53fe34b9b4"
     },
     {
         "path": "about-us",
@@ -12,7 +12,7 @@
     {
         "path": "/about-us/index.html",
         "type": "file",
-        "md5": "a0623ca32de1e33a0e93154056779fac"
+        "md5": "f78f7508f940808332d3dc1444f94e11"
     },
     {
         "path": "assets",
@@ -107,7 +107,7 @@
     {
         "path": "/authors/andy-c-goad/index.html",
         "type": "file",
-        "md5": "c6bd013f962a75b84dbcdb4671332260"
+        "md5": "325647b7098137fe3b9dab85067bfb95"
     },
     {
         "path": "authors/andy-c-goad/page",
@@ -122,7 +122,7 @@
     {
         "path": "/authors/andy-c-goad/page/2/index.html",
         "type": "file",
-        "md5": "dfe61b75ffaf0b9bfc1910ed5a73d862"
+        "md5": "14776723952e1cec2d0edd0ba2578d63"
     },
     {
         "path": "authors/andy-c-goad/page/3",
@@ -132,7 +132,7 @@
     {
         "path": "/authors/andy-c-goad/page/3/index.html",
         "type": "file",
-        "md5": "a258eb3c9ee3ad59bfc1c69c6d4da8f3"
+        "md5": "ece2b17fd019c1d65e33f725cb9f0ab5"
     },
     {
         "path": "contact-us",
@@ -142,7 +142,7 @@
     {
         "path": "/contact-us/index.html",
         "type": "file",
-        "md5": "00721ffb150e27d12b6bb1e417a29fca"
+        "md5": "f2f81c61dbc08b29f16f337d1686172e"
     },
     {
         "path": "creating-a-stylish-and-functional-bedroom-with-modern-storage-solutions",
@@ -152,7 +152,7 @@
     {
         "path": "/creating-a-stylish-and-functional-bedroom-with-modern-storage-solutions/index.html",
         "type": "file",
-        "md5": "d77124ff476000db3c9fb4099ab65314"
+        "md5": "b7098fe69425b3ea2696d45a3dc4142b"
     },
     {
         "path": "creating-a-stylish-and-functional-bedroom-with-modern-wardrobe-designs",
@@ -162,7 +162,7 @@
     {
         "path": "/creating-a-stylish-and-functional-bedroom-with-modern-wardrobe-designs/index.html",
         "type": "file",
-        "md5": "c71c9267b7cf5f87abe59e46f44af6fe"
+        "md5": "c1bd5f2d7fc8dd8adc5dc2fbb6691bc1"
     },
     {
         "path": "creating-a-stylish-and-organized-bedroom-with-modern-storage-solutions",
@@ -172,7 +172,7 @@
     {
         "path": "/creating-a-stylish-and-organized-bedroom-with-modern-storage-solutions/index.html",
         "type": "file",
-        "md5": "1e086075c71a2258adfffb8236ce2f1c"
+        "md5": "13709b9d485c9691c8c9f451c1fe7c3a"
     },
     {
         "path": "creating-an-organized-and-luxurious-bedroom-with-functional-storage-furniture",
@@ -182,7 +182,7 @@
     {
         "path": "/creating-an-organized-and-luxurious-bedroom-with-functional-storage-furniture/index.html",
         "type": "file",
-        "md5": "0766d0766f963e3ef5f39590496df05d"
+        "md5": "7a9d4b8c8e1f16cb0f84977a471cdc90"
     },
     {
         "path": "creating-an-organized-and-stylish-closet-for-modern-living",
@@ -192,7 +192,7 @@
     {
         "path": "/creating-an-organized-and-stylish-closet-for-modern-living/index.html",
         "type": "file",
-        "md5": "ca881d2f5d6d815ae5e6ac4eee36a0d4"
+        "md5": "6a9e092ff00db9d269550edda01a41dc"
     },
     {
         "path": "creating-an-organized-and-stylish-home-with-modern-storage-solutions",
@@ -202,7 +202,7 @@
     {
         "path": "/creating-an-organized-and-stylish-home-with-modern-storage-solutions/index.html",
         "type": "file",
-        "md5": "c2fba58f4f3c2f254f8d9cbccdf45b2c"
+        "md5": "9b70243b154ea39c2cd4cb81548fbdc3"
     },
     {
         "path": "creating-an-organized-and-stylish-home-with-smart-shoe-storage-solutions",
@@ -212,7 +212,7 @@
     {
         "path": "/creating-an-organized-and-stylish-home-with-smart-shoe-storage-solutions/index.html",
         "type": "file",
-        "md5": "855fea616347ffbaa9999d7f85c1042d"
+        "md5": "7ee36113fff80ccaca3dad7a599c59f9"
     },
     {
         "path": "creative-bedroom-storage-solutions-for-modern-homes",
@@ -222,7 +222,7 @@
     {
         "path": "/creative-bedroom-storage-solutions-for-modern-homes/index.html",
         "type": "file",
-        "md5": "853391018ea7dc3d273f929ebaacc27b"
+        "md5": "0d40d90a74778fa3211adc7bf2b956ce"
     },
     {
         "path": "elegant-bedroom-storage-ideas-for-protecting-and-organizing-personal-accessories",
@@ -232,7 +232,17 @@
     {
         "path": "/elegant-bedroom-storage-ideas-for-protecting-and-organizing-personal-accessories/index.html",
         "type": "file",
-        "md5": "15fcdef1c55becdf56f19ab2631ccf6b"
+        "md5": "b7d769a188b31b6612090ee932960d2a"
+    },
+    {
+        "path": "elegant-storage-solutions-for-modern-bedrooms",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elegant-storage-solutions-for-modern-bedrooms/index.html",
+        "type": "file",
+        "md5": "0063f14a77416802c5f3691b48b50361"
     },
     {
         "path": "elegant-ways-to-organize-and-protect-your-precious-accessories",
@@ -242,7 +252,7 @@
     {
         "path": "/elegant-ways-to-organize-and-protect-your-precious-accessories/index.html",
         "type": "file",
-        "md5": "8ccb0a2b1bac6c09d0bb7287225106f4"
+        "md5": "38a09a15937af90045a5cdafae92282a"
     },
     {
         "path": "enhancing-modern-bedrooms-with-elegant-and-functional-wardrobe-designs",
@@ -252,17 +262,17 @@
     {
         "path": "/enhancing-modern-bedrooms-with-elegant-and-functional-wardrobe-designs/index.html",
         "type": "file",
-        "md5": "4a382319e9a26d2315e39b829c340fd0"
+        "md5": "b70349c04f57f41c1a1feee3fbbc5888"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "96da87fb6dd62af0252ee05df50b84f9"
+        "md5": "4c15da992b6f4b1ea3a49277e2ed6d5d"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "5c169a4bfa72867877fcce008b0988c7"
+        "md5": "d7e11f44ca1cff0be4248e421a3afe4e"
     },
     {
         "path": "how-to-create-a-brighter-and-more-spacious-bedroom-with-smart-design-choices",
@@ -272,7 +282,7 @@
     {
         "path": "/how-to-create-a-brighter-and-more-spacious-bedroom-with-smart-design-choices/index.html",
         "type": "file",
-        "md5": "70ca3045f50478257cc06927e50c76e0"
+        "md5": "7301fbca42ebd3c22819d5e28f627124"
     },
     {
         "path": "how-to-create-a-stylish-and-functional-bedroom-with-unique-storage-furniture",
@@ -282,12 +292,12 @@
     {
         "path": "/how-to-create-a-stylish-and-functional-bedroom-with-unique-storage-furniture/index.html",
         "type": "file",
-        "md5": "22fc7345f2e3443187e81b712be096b9"
+        "md5": "c0681a4c89a9a5647ed9c7885a264543"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "63575f88a7554b7b374ef22ba489029e"
+        "md5": "678348137970bbec58c88226b958e244"
     },
     {
         "path": "maximizing-bedroom-space-with-practical-and-stylish-storage-solutions",
@@ -297,7 +307,7 @@
     {
         "path": "/maximizing-bedroom-space-with-practical-and-stylish-storage-solutions/index.html",
         "type": "file",
-        "md5": "4c101f1712325204276fd9b4f639bb05"
+        "md5": "c45bf8608e705782d7209cd70f297548"
     },
     {
         "path": "media",
@@ -1075,6 +1085,186 @@
         "md5": "5adf9466ccdc8522c5ebde65e69cfa0f"
     },
     {
+        "path": "media/posts/24",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/24/images-2026-12-12T211939.547.jpg",
+        "type": "file",
+        "md5": "505af50b9ba21be7c68afe4b1bfb04e0"
+    },
+    {
+        "path": "/media/posts/24/images-2026-12-12T211955.192.jpg",
+        "type": "file",
+        "md5": "aa315a0d66b2a677425db45c167bb6e7"
+    },
+    {
+        "path": "media/posts/24/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/24/responsive/images-2026-12-12T211939.547-md.jpg",
+        "type": "file",
+        "md5": "81dd022967b35f1c8b00d44265495ab0"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-2026-12-12T211939.547-sm.jpg",
+        "type": "file",
+        "md5": "81dd022967b35f1c8b00d44265495ab0"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-2026-12-12T211939.547-xl.jpg",
+        "type": "file",
+        "md5": "81dd022967b35f1c8b00d44265495ab0"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-2026-12-12T211939.547-xs.jpg",
+        "type": "file",
+        "md5": "9306f92aad9ebedec10d911812c3aaa8"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-2026-12-12T211955.192-md.jpg",
+        "type": "file",
+        "md5": "f2003999b30c4b86fc73067d6ffdd266"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-2026-12-12T211955.192-sm.jpg",
+        "type": "file",
+        "md5": "769b78130316b9088632df2d63a35db4"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-2026-12-12T211955.192-xl.jpg",
+        "type": "file",
+        "md5": "f2003999b30c4b86fc73067d6ffdd266"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-2026-12-12T211955.192-xs.jpg",
+        "type": "file",
+        "md5": "ad20acf314f306559cf622c10b7a893b"
+    },
+    {
+        "path": "media/posts/25",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/25/images-2026-12-12T213216.119.jpg",
+        "type": "file",
+        "md5": "123c2deffa53eeb65310c4284f1afa56"
+    },
+    {
+        "path": "/media/posts/25/images-2026-12-12T213244.072.jpg",
+        "type": "file",
+        "md5": "1b84ee382aac9338f13048a8d310a24e"
+    },
+    {
+        "path": "media/posts/25/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-12T213216.119-md.jpg",
+        "type": "file",
+        "md5": "65e8188e86a4c3be9cf3fec18b526825"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-12T213216.119-sm.jpg",
+        "type": "file",
+        "md5": "335c3be7ccd8d66d0678049c11bfd7e0"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-12T213216.119-xl.jpg",
+        "type": "file",
+        "md5": "65e8188e86a4c3be9cf3fec18b526825"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-12T213216.119-xs.jpg",
+        "type": "file",
+        "md5": "0a5477eaa36f67cf1cc1d29faf717f93"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-12T213244.072-md.jpg",
+        "type": "file",
+        "md5": "e83950f19fce1ad2ef087f8447bf1553"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-12T213244.072-sm.jpg",
+        "type": "file",
+        "md5": "570503931e04bd9d4fb1389d2d5567ea"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-12T213244.072-xl.jpg",
+        "type": "file",
+        "md5": "e83950f19fce1ad2ef087f8447bf1553"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-12T213244.072-xs.jpg",
+        "type": "file",
+        "md5": "3f636dfddbe97d87be1de3b8fbb2eae7"
+    },
+    {
+        "path": "media/posts/26",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/26/images-2026-12-12T213838.481.jpg",
+        "type": "file",
+        "md5": "184a3301d3b32597af3485ab99fd818b"
+    },
+    {
+        "path": "/media/posts/26/images-2026-12-12T213849.355.jpg",
+        "type": "file",
+        "md5": "dcfd4ab4dceb5266c471c4f12058c1a0"
+    },
+    {
+        "path": "media/posts/26/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-12T213838.481-md.jpg",
+        "type": "file",
+        "md5": "a6deeb291c5bfbc5dd2efef735d3f738"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-12T213838.481-sm.jpg",
+        "type": "file",
+        "md5": "a6deeb291c5bfbc5dd2efef735d3f738"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-12T213838.481-xl.jpg",
+        "type": "file",
+        "md5": "a6deeb291c5bfbc5dd2efef735d3f738"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-12T213838.481-xs.jpg",
+        "type": "file",
+        "md5": "7c20f5bf0edd4891aba306341b93a3fd"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-12T213849.355-md.jpg",
+        "type": "file",
+        "md5": "7002a25620f24b68ccb1ef35eb00a8e2"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-12T213849.355-sm.jpg",
+        "type": "file",
+        "md5": "7002a25620f24b68ccb1ef35eb00a8e2"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-12T213849.355-xl.jpg",
+        "type": "file",
+        "md5": "7002a25620f24b68ccb1ef35eb00a8e2"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-12T213849.355-xs.jpg",
+        "type": "file",
+        "md5": "6c14fb03d32ea2010706ddf2d73f55bd"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -1327,7 +1517,7 @@
     {
         "path": "/modern-bedroom-design-ideas-for-a-stylish-and-organized-home/index.html",
         "type": "file",
-        "md5": "da2b289e721ef69bd5ab222a7cf28780"
+        "md5": "a1d9ef4df14782a719a223d66afcc65d"
     },
     {
         "path": "page",
@@ -1342,7 +1532,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "2f03a20552e6fb938d43eb45ba9bfdf8"
+        "md5": "c1bdba65442ac0d2097f917f19d749b9"
     },
     {
         "path": "page/3",
@@ -1352,7 +1542,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "5f208544bfb293af3b07cd3d0a756be6"
+        "md5": "06f847e36af951fd2c068a57bf89dffb"
     },
     {
         "path": "privacy-policy",
@@ -1362,7 +1552,7 @@
     {
         "path": "/privacy-policy/index.html",
         "type": "file",
-        "md5": "540ab50dbd9d1a495f44502468b54ca9"
+        "md5": "31ce8dff0c8ed7b1ec061436228b9788"
     },
     {
         "path": "robots.txt",
@@ -1372,7 +1562,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "18999630cf2539c71cfdb815800e0ac2"
+        "md5": "6f87b7eec5ec7917a146e8b72e078610"
     },
     {
         "path": "sitemap.xsl",
@@ -1387,7 +1577,7 @@
     {
         "path": "/smart-bedroom-organization-ideas-for-a-comfortable-and-clutter-free-home/index.html",
         "type": "file",
-        "md5": "9a48cb514fd73d19e6a35d2e6dbf545f"
+        "md5": "0b59ccd9d89632d850cf62eefc9b5abe"
     },
     {
         "path": "smart-bedroom-storage-ideas-for-modern-and-organized-living-spaces",
@@ -1397,7 +1587,17 @@
     {
         "path": "/smart-bedroom-storage-ideas-for-modern-and-organized-living-spaces/index.html",
         "type": "file",
-        "md5": "f4514895b62f96286752b55044806522"
+        "md5": "dd07dbff173bb6771e01429acc1dc4d7"
+    },
+    {
+        "path": "smart-storage-solutions-for-angled-spaces",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/smart-storage-solutions-for-angled-spaces/index.html",
+        "type": "file",
+        "md5": "169c9f03ed3f8614be9c0ef4a15bf4dc"
     },
     {
         "path": "smart-storage-solutions-for-bedrooms-with-sloped-ceilings",
@@ -1407,7 +1607,7 @@
     {
         "path": "/smart-storage-solutions-for-bedrooms-with-sloped-ceilings/index.html",
         "type": "file",
-        "md5": "82ea850a189662187538f49319943096"
+        "md5": "10ab0dc1a37a7ba76d90d5f23acae72f"
     },
     {
         "path": "smart-storage-solutions-for-bedrooms-with-unique-architectural-features",
@@ -1417,7 +1617,17 @@
     {
         "path": "/smart-storage-solutions-for-bedrooms-with-unique-architectural-features/index.html",
         "type": "file",
-        "md5": "c513bce57ec0ec601971192c9d75fddf"
+        "md5": "a632b43fe7ee7c421a89e96e2810270a"
+    },
+    {
+        "path": "stylish-and-practical-solutions-for-organized-footwear",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/stylish-and-practical-solutions-for-organized-footwear/index.html",
+        "type": "file",
+        "md5": "07d9ad24b0beb40c59913e4f8906d62d"
     },
     {
         "path": "tags",
@@ -1432,7 +1642,7 @@
     {
         "path": "/tags/built-in-wall-closets/index.html",
         "type": "file",
-        "md5": "ba0426c9d14790a16bbc9fd2fe5ad873"
+        "md5": "e4cb189dbc67c3764a6369d23773f792"
     },
     {
         "path": "tags/closet-storage-drawers",
@@ -1442,7 +1652,7 @@
     {
         "path": "/tags/closet-storage-drawers/index.html",
         "type": "file",
-        "md5": "e85f59cadb86083c2f990602e3d8d3c3"
+        "md5": "b0aea85c5ddac4697276a4d5ad090597"
     },
     {
         "path": "tags/custom-island-dressers",
@@ -1452,7 +1662,7 @@
     {
         "path": "/tags/custom-island-dressers/index.html",
         "type": "file",
-        "md5": "d3fe1ffcd5cc5b64c8118a73ea1b7b98"
+        "md5": "1396ef171a9de5b46c7fb9e4e70d9c7b"
     },
     {
         "path": "tags/fitted-bedroom-closets",
@@ -1462,7 +1672,7 @@
     {
         "path": "/tags/fitted-bedroom-closets/index.html",
         "type": "file",
-        "md5": "25fb93b1abef5726e7fc5793758b6a7c"
+        "md5": "7b63a8ba0cadc30dc43ad7ddacf087cf"
     },
     {
         "path": "tags/glass-panel-wardrobes",
@@ -1472,12 +1682,12 @@
     {
         "path": "/tags/glass-panel-wardrobes/index.html",
         "type": "file",
-        "md5": "81b41cc272ce406f3d57417a7e8478fc"
+        "md5": "f254690b84245d09483c232b4ef46187"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "26b83dfc76bd671eacec244d682826bf"
+        "md5": "386613f3482db207ac69acbd0deddb62"
     },
     {
         "path": "tags/matte-finish-sliders",
@@ -1487,7 +1697,7 @@
     {
         "path": "/tags/matte-finish-sliders/index.html",
         "type": "file",
-        "md5": "224caa9e6b6a2aa5697f63a25ec12976"
+        "md5": "a04183b8ade9e2cb94a18961a9094426"
     },
     {
         "path": "tags/modular-closet-organizers",
@@ -1497,7 +1707,7 @@
     {
         "path": "/tags/modular-closet-organizers/index.html",
         "type": "file",
-        "md5": "12e66b084f80627ffd87d8ada9fbcf10"
+        "md5": "87ef16e7d325a55833be8b6a67dbffba"
     },
     {
         "path": "tags/open-hanging-rails",
@@ -1507,7 +1717,7 @@
     {
         "path": "/tags/open-hanging-rails/index.html",
         "type": "file",
-        "md5": "df82b311f8eeb99064caba1d60e1367d"
+        "md5": "f3668cec7fa988d60655e08b50c7e251"
     },
     {
         "path": "tags/shoe-display-towers",
@@ -1517,7 +1727,7 @@
     {
         "path": "/tags/shoe-display-towers/index.html",
         "type": "file",
-        "md5": "195da70322729069ef9706f4156e2d13"
+        "md5": "3f712ff451e6640ad2d44f84ab4ab1c3"
     },
     {
         "path": "tags/sliding-door-closets",
@@ -1527,7 +1737,7 @@
     {
         "path": "/tags/sliding-door-closets/index.html",
         "type": "file",
-        "md5": "51444ed5ad9ee14665288892934118e7"
+        "md5": "2da78323d841c92ac902bbf3e5252ade"
     },
     {
         "path": "tags/sloped-ceiling-closets",
@@ -1537,7 +1747,7 @@
     {
         "path": "/tags/sloped-ceiling-closets/index.html",
         "type": "file",
-        "md5": "224759a9fb2664941a892d2eb845dd4c"
+        "md5": "023f491bc94a62a347cf2b66d412f42c"
     },
     {
         "path": "tags/under-bed-drawer-units",
@@ -1547,7 +1757,7 @@
     {
         "path": "/tags/under-bed-drawer-units/index.html",
         "type": "file",
-        "md5": "ea4ad9c1d070ef32d3f7a21dbedc63e6"
+        "md5": "06525e24178293dfdb171633c78e4b6f"
     },
     {
         "path": "tags/velvet-lined-jewelry-trays",
@@ -1557,7 +1767,7 @@
     {
         "path": "/tags/velvet-lined-jewelry-trays/index.html",
         "type": "file",
-        "md5": "3cada3ebc8e3994719d3a70d767c9bc7"
+        "md5": "ae7f13623f9f2a332738ef385288ed92"
     },
     {
         "path": "tags/walk-in-wardrobe-systems",
@@ -1567,7 +1777,7 @@
     {
         "path": "/tags/walk-in-wardrobe-systems/index.html",
         "type": "file",
-        "md5": "87a82b70fbab6d65c892aa8ac906fec0"
+        "md5": "dc53349aa2ef68324a3fa3eebb5f7390"
     },
     {
         "path": "transforming-your-bedroom-with-stylish-and-functional-storage-furniture",
@@ -1577,6 +1787,6 @@
     {
         "path": "/transforming-your-bedroom-with-stylish-and-functional-storage-furniture/index.html",
         "type": "file",
-        "md5": "fa6c3e1bbfc830c550e45b0b9e2abc00"
+        "md5": "24106b57436c1da67ad256493a5bc765"
     }
 ]
